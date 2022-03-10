@@ -1,1 +1,1 @@
-welcome to haroon's spare miniscule occasional idea notepad! where i occasionally write. things
+welcome to haroon's spare miniscule occasional idea notepad! where i occasionally write. things that every now and then make sense.
