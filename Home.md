@@ -1,1 +1,1 @@
-welcome to haroon's miniscule occasional stand-in idea notebook!
+welcome to haroon's spare miniscule occasional idea notepad! where i occasionally write. things
