@@ -1,0 +1,4 @@
+I was crying. Warm tears smeared the dirt caking my face. My eyes were burning. I couldn't breathe. I shook, frantically stumbling back onto my feet into the enveloping darkness, leaning on rough bark nearby. The wind had been knocked out of me. I whipped my hand around but it failed to grasp the pack I had been holding onto earlier. Frustrated, I rubbed my eyes and took steps forward. I struggled to hold back a yell. The rustling behind me was only growing closer.
+
+Within seconds, I was back to running through the cold forest barely illuminated with filtered moonlight, sloppily sidestepping fallen branches and rocks, desperately pushing forward. My eyes and head ached as if the darkness itself were pressing in with solemn emptiness. My left arm stung from falling on the staggered splinters of the ground in a vain attempt to protect the rest of my body. Still, my head pounded in synchrony with the steps of what was following behind me.
+
