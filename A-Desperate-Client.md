@@ -41,3 +41,9 @@ She glanced back at the Investigator, now sitting upright, as if she was surpris
 "There could be many reasons why Arvid is gone from home. Why is it that you are so insistent that he is missing, of all things?"
 
 She shifted her view upwards, once again, and spoke barely above a whisper. "Because he told me he would be himself."
+
+Silence. The Investigator leaned back, the wooden chair creaking faintly. He sighed. He eyed a paper on his desk filled with lists of names. He shifted his eyes upwards, and with a slight shrug and a faint apologetic smile, he crossed out one of the many names there. The client sitting across from the Investigator held her breath, and her eyes widened. 
+	
+A few moments later, the young man, who had been focused on whittling a thin stick, was interrupted by the impact of a wooden door slamming shut, and a pink-eyed and lachrymose young woman walking out from it. He raised an eyebrow and set down the stick and knife in his hand, and then strolled to the space in front of the door. He gave a nonchalant knock. Within a few seconds, the door slid open a few inches and a face appeared. 
+
+“New client!” the young man exclaimed. 
